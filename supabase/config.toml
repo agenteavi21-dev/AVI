@@ -1,0 +1,4 @@
+# Supabase edge functions (standard Supabase config)
+
+[functions.avi-chat]
+verify_jwt = false
